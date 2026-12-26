@@ -1,7 +1,7 @@
 # Avaliação do Trade-off entre Privacidade e Utilidade em Modelos de Machine Learning
 
-[[https://colab.research.google.com/assets/colab-badge.svg]](https://colab.research.google.com/github/felipezp/tcc-privacidade-utilidade-ml/blob/main/notebooks/Experimentos_TCC_Privacidade_ML.ipynb)
-[[https://img.shields.io/badge/License-MIT-blue.svg]](LICENSE)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/felipezp/tcc-privacidade-utilidade-ml/blob/main/notebooks/Experimentos_TCC_Privacidade_ML.ipynb)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Repositório oficial do Trabalho de Conclusão de Curso (TCC) da **Especialização Profissional em Ciência de Dados** (Extecamp / UNICAMP).
 
@@ -43,10 +43,10 @@ Os experimentos utilizam a base pública **Default of Credit Card Clients** (UCI
 ```text
 tcc-privacidade-utilidade-ml/
 ├── notebooks/
-│   └── Experimentos_TCC_Privacidade_ML.ipynb   # Protocolo experimental completo e reprodutível
+│   └── Experimentos_TCC_Privacidade_ML.ipynb   # Protocolo experimental completo
 ├── figures/
-│   ├── Fig1_PD_Dados_vs_Treinamento.png        # Comparação PD Estratégia A vs. Estratégia B (400 dpi)
-│   └── Fig2_Tradeoff_Privacidade_Utilidade.png # Trade-off Δ% AUC-ROC por técnica e modelo (400 dpi)
+│   ├── Fig1_PD_Dados_vs_Treinamento.png        # PD Estratégia A vs. Estratégia B (400 dpi)
+│   └── Fig2_Tradeoff_Privacidade_Utilidade.png # Trade-off Δ% AUC-ROC (400 dpi)
 ├── results/
 │   ├── resumo_tabelas_ieee.txt                 # Resumo consolidado das Tabelas III a VI
 │   ├── resultados_tcc_completos.csv            # Métricas completas por cenário e modelo
@@ -55,3 +55,29 @@ tcc-privacidade-utilidade-ml/
 ├── .gitignore
 ├── LICENSE
 └── README.md
+```
+
+## Como Reproduzir
+
+### Opção 1 — Google Colab (recomendado)
+Clique no botão **Open in Colab** no topo deste README e execute todas as células sequencialmente (`Ambiente de execução > Executar tudo`).
+
+### Opção 2 — Execução Local
+```bash
+git clone https://github.com/felipezp/tcc-privacidade-utilidade-ml.git
+cd tcc-privacidade-utilidade-ml
+python -m venv .venv
+source .venv/bin/activate  # No Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter notebook notebooks/Experimentos_TCC_Privacidade_ML.ipynb
+```
+
+A base *Default of Credit Card Clients* (UCI ID 350) é carregada automaticamente via `ucimlrepo` (com fallback para download direto do repositório da UCI).
+
+## Base de Dados e Referência
+
+- Yeh, I.-C., & Lien, C.-H. (2009). *The comparisons of data mining techniques for the predictive accuracy of probability of default of credit card clients*. Expert Systems with Applications, 36(2), 2473–2480. [UCI Machine Learning Repository (ID 350)](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients).
+
+## Licença
+
+Este projeto está licenciado sob a licença MIT — consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
