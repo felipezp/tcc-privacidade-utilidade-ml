@@ -1,7 +1,7 @@
 # Avaliação do Trade-off entre Privacidade e Utilidade em Modelos de Machine Learning
 
-[Open In Colab](https://www.google.com/search?q=https%3A%2F%2Fcolab.research.google.com%2Fgithub%2Ffelipezp%2Ftcc-privacidade-utilidade-ml%2Fblob%2Fmain%2Fnotebooks%2FExperimentos_TCC_Privacidade_ML.ipynb)
-[License: MIT](https://www.google.com/search?q=LICENSE)
+[[https://colab.research.google.com/assets/colab-badge.svg]](https://colab.research.google.com/github/felipezp/tcc-privacidade-utilidade-ml/blob/main/notebooks/Experimentos_TCC_Privacidade_ML.ipynb)
+[[https://img.shields.io/badge/License-MIT-blue.svg]](LICENSE)
 
 Repositório oficial do Trabalho de Conclusão de Curso (TCC) da **Especialização Profissional em Ciência de Dados** (Extecamp / UNICAMP).
 
